@@ -1,0 +1,7 @@
+# Default Model Configuration
+name: "SimpleNet"
+input_size: 784
+hidden_sizes: [256, 128, 64]
+output_size: 10
+dropout: 0.5
+activation: "relu"

@@ -1,0 +1,48 @@
+# Main Configuration File
+defaults:
+  - model: default
+  - data: default
+  - _self_
+
+# Experiment Settings
+experiment:
+  name: "default_experiment"
+  seed: 42
+  output_dir: "./outputs"
+
+# Training Settings
+training:
+  epochs: 100
+  batch_size: 32
+  num_workers: 4
+  device: "cuda"  # cuda or cpu
+  mixed_precision: false
+  gradient_clip: 1.0
+
+# Optimizer Settings
+optimizer:
+  name: "Adam"
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  betas: [0.9, 0.999]
+
+# Scheduler Settings
+scheduler:
+  name: "CosineAnnealingLR"
+  T_max: ${training.epochs}
+  eta_min: 1e-6
+
+# Logging Settings
+logging:
+  wandb:
+    project: "icml_workshop"
+    entity: null  # wandb username or team name
+    enabled: true
+  log_interval: 10
+  save_interval: 10
+
+# Checkpoint Settings
+checkpoint:
+  save_dir: "./checkpoints"
+  resume: null  # path to checkpoint to resume from
+  save_top_k: 3

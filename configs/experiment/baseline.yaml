@@ -1,0 +1,12 @@
+# @package _global_
+# Baseline experiment configuration
+
+experiment:
+  name: "baseline"
+
+training:
+  epochs: 50
+  batch_size: 64
+
+optimizer:
+  learning_rate: 0.001

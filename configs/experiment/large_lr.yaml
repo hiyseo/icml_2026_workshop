@@ -1,0 +1,12 @@
+# @package _global_
+# Large learning rate experiment
+
+experiment:
+  name: "large_lr"
+
+training:
+  epochs: 50
+  batch_size: 64
+
+optimizer:
+  learning_rate: 0.01
